@@ -100,6 +100,8 @@ function keepWordsOnScreen(fragment) {
   const qr = document.body.classList.contains('with-submission-qr')
     ? document.querySelector('.submission-qr').offsetWidth + 32 : 0;
   const right = innerWidth - qr - margin;
+  words.classList.remove('words-over-photo');
+  fragment.element.classList.remove('caption-in-front');
   words.style.translate = 'none';
   const available = Math.max(1, (right - margin) / scale);
   // Give guest captions enough room for a short phrase even beside a narrow photo.
@@ -110,6 +112,66 @@ function keepWordsOnScreen(fragment) {
   const dx = rect.left < margin ? margin - rect.left : Math.min(0, right - rect.right);
   const dy = rect.top < margin ? margin - rect.top : Math.min(0, innerHeight - margin - rect.bottom);
   words.style.translate = `${dx / scale}px ${dy / scale}px`;
+}
+
+function avoidCaptionOverlap() {
+  const scale = screen.getBoundingClientRect().width / 1512;
+  if (!(scale > 0)) return;
+  const margin = 32;
+  const panel = document.querySelector('.submission-qr');
+  const right = innerWidth - margin - (document.body.classList.contains('with-submission-qr')
+    ? panel.offsetWidth + 32 : 0);
+  const bottom = innerHeight - margin;
+  const gap = Math.max(6, 10 * scale);
+  const pictures = [...fragments].flatMap(fragment =>
+    fragment.imageBox ? [fragment.imageBox.getBoundingClientRect()] : []);
+  const heading = screen.querySelector('.question');
+  if (heading) pictures.push(heading.getBoundingClientRect());
+  const placed = [];
+
+  for (const fragment of fragments) {
+    const words = fragment.element.querySelector('.words');
+    if (!words) continue;
+    words.classList.remove('words-over-photo');
+    fragment.element.classList.remove('caption-in-front');
+    const rect = words.getBoundingClientRect();
+    const obstacles = [...pictures, ...placed];
+    const overlaps = (x, y, obstacle) =>
+      x < obstacle.right + gap && x + rect.width > obstacle.left - gap &&
+      y < obstacle.bottom + gap && y + rect.height > obstacle.top - gap;
+
+    if (!obstacles.some(obstacle => overlaps(rect.left, rect.top, obstacle))) {
+      placed.push(rect);
+      continue;
+    }
+
+    const xs = new Set([rect.left]);
+    const ys = new Set([rect.top]);
+    for (const obstacle of obstacles) {
+      xs.add(obstacle.right + gap);
+      xs.add(obstacle.left - rect.width - gap);
+      ys.add(obstacle.bottom + gap);
+      ys.add(obstacle.top - rect.height - gap);
+    }
+    let nearest;
+    let best = (150 * scale) ** 2;
+    for (const x of xs) for (const y of ys) {
+      const cost = (x - rect.left) ** 2 + (y - rect.top) ** 2;
+      if (cost >= best || x < margin || x + rect.width > right ||
+          y < margin || y + rect.height > bottom ||
+          obstacles.some(obstacle => overlaps(x, y, obstacle))) continue;
+      best = cost;
+      nearest = {x, y};
+    }
+    if (nearest) {
+      const [x, y] = words.style.translate.split(' ').map(Number.parseFloat);
+      words.style.translate = `${x + (nearest.x - rect.left) / scale}px ${y + (nearest.y - rect.top) / scale}px`;
+    } else {
+      words.classList.add('words-over-photo');
+      fragment.element.classList.add('caption-in-front');
+    }
+    placed.push(words.getBoundingClientRect());
+  }
 }
 
 function show(cue, now, due, entry = entries.get(cue.id)) {
@@ -124,6 +186,7 @@ function show(cue, now, due, entry = entries.get(cue.id)) {
     retireAt: due + cue.stay, removeAt: Infinity });
   fragments.add(fragment);
   positionFragment(fragment);
+  avoidCaptionOverlap();
   fragment.element.style.visibility = '';
   effects.animate(fragment, cue.order ?? 'together');
   effects.catchPrevious(fragment, now);
@@ -263,6 +326,7 @@ function fit() {
   screen.style.setProperty('--visible-extension', edgeExtension + 'px');
   screen.style.setProperty('--scale', scale);
   for (const fragment of fragments) positionFragment(fragment);
+  avoidCaptionOverlap();
 }
 
 function updatePause() {
