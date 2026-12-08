@@ -153,13 +153,3 @@ body::after {
 #local-file-help a {
   color: inherit;
 }
-
-
-.fragment.caption-in-front { z-index: 1; }
-.words.words-over-photo {
-  position: relative;
-  z-index: 1;
-  background: var(--paper);
-  box-shadow: 0 0 0 4px var(--paper);
-  mask-image: none;
-}

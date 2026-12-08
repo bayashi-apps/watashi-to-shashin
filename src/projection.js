@@ -100,8 +100,6 @@ function keepWordsOnScreen(fragment) {
   const qr = document.body.classList.contains('with-submission-qr')
     ? document.querySelector('.submission-qr').offsetWidth + 32 : 0;
   const right = innerWidth - qr - margin;
-  words.classList.remove('words-over-photo');
-  fragment.element.classList.remove('caption-in-front');
   words.style.translate = 'none';
   const available = Math.max(1, (right - margin) / scale);
   // Give guest captions enough room for a short phrase even beside a narrow photo.
@@ -114,64 +112,73 @@ function keepWordsOnScreen(fragment) {
   words.style.translate = `${dx / scale}px ${dy / scale}px`;
 }
 
-function avoidCaptionOverlap() {
+function placeFragment(fragment, neighbors) {
+  positionFragment(fragment);
   const scale = screen.getBoundingClientRect().width / 1512;
-  if (!(scale > 0)) return;
+  if (!(scale > 0)) return false;
+  const words = fragment.element.querySelector('.words');
+  const photo = fragment.imageBox?.getBoundingClientRect();
+  const caption = words?.getBoundingClientRect();
   const margin = 32;
-  const panel = document.querySelector('.submission-qr');
-  const right = innerWidth - margin - (document.body.classList.contains('with-submission-qr')
-    ? panel.offsetWidth + 32 : 0);
+  const qr = document.body.classList.contains('with-submission-qr')
+    ? document.querySelector('.submission-qr').offsetWidth + 32 : 0;
+  const right = innerWidth - margin - qr;
   const bottom = innerHeight - margin;
   const gap = Math.max(6, 10 * scale);
-  const pictures = [...fragments].flatMap(fragment =>
-    fragment.imageBox ? [fragment.imageBox.getBoundingClientRect()] : []);
-  const heading = screen.querySelector('.question');
-  if (heading) pictures.push(heading.getBoundingClientRect());
-  const placed = [];
-
-  for (const fragment of fragments) {
-    const words = fragment.element.querySelector('.words');
-    if (!words) continue;
-    words.classList.remove('words-over-photo');
-    fragment.element.classList.remove('caption-in-front');
-    const rect = words.getBoundingClientRect();
-    const obstacles = [...pictures, ...placed];
-    const overlaps = (x, y, obstacle) =>
-      x < obstacle.right + gap && x + rect.width > obstacle.left - gap &&
-      y < obstacle.bottom + gap && y + rect.height > obstacle.top - gap;
-
-    if (!obstacles.some(obstacle => overlaps(rect.left, rect.top, obstacle))) {
-      placed.push(rect);
-      continue;
-    }
-
-    const xs = new Set([rect.left]);
-    const ys = new Set([rect.top]);
-    for (const obstacle of obstacles) {
-      xs.add(obstacle.right + gap);
-      xs.add(obstacle.left - rect.width - gap);
-      ys.add(obstacle.bottom + gap);
-      ys.add(obstacle.top - rect.height - gap);
-    }
-    let nearest;
-    let best = (150 * scale) ** 2;
-    for (const x of xs) for (const y of ys) {
-      const cost = (x - rect.left) ** 2 + (y - rect.top) ** 2;
-      if (cost >= best || x < margin || x + rect.width > right ||
-          y < margin || y + rect.height > bottom ||
-          obstacles.some(obstacle => overlaps(x, y, obstacle))) continue;
-      best = cost;
-      nearest = {x, y};
-    }
-    if (nearest) {
-      const [x, y] = words.style.translate.split(' ').map(Number.parseFloat);
-      words.style.translate = `${x + (nearest.x - rect.left) / scale}px ${y + (nearest.y - rect.top) / scale}px`;
-    } else {
-      words.classList.add('words-over-photo');
-      fragment.element.classList.add('caption-in-front');
-    }
-    placed.push(words.getBoundingClientRect());
+  const heading = screen.querySelector('.question').getBoundingClientRect();
+  const photos = [heading];
+  const captions = [heading];
+  for (const neighbor of neighbors) {
+    if (neighbor.imageBox) photos.push(neighbor.imageBox.getBoundingClientRect());
+    const label = neighbor.element.querySelector('.words');
+    if (label) captions.push(label.getBoundingClientRect());
   }
+  const overlaps = (rect, dx, dy, obstacle) =>
+    rect.left + dx < obstacle.right + gap && rect.right + dx > obstacle.left - gap &&
+    rect.top + dy < obstacle.bottom + gap && rect.bottom + dy > obstacle.top - gap;
+  const captionClear = (dx, dy) => !caption || (
+    caption.left + dx >= margin - .1 && caption.right + dx <= right + .1 &&
+    caption.top + dy >= margin - .1 && caption.bottom + dy <= bottom + .1 &&
+    !photos.some(item => overlaps(caption, dx, dy, item)) &&
+    !captions.some(item => overlaps(caption, dx, dy, item))
+  );
+  const photoClear = (dx, dy) => !photo || !captions.some(item => overlaps(photo, dx, dy, item));
+  if (photoClear(0, 0) && captionClear(0, 0) &&
+      (!photo || !caption || !overlaps(caption, 0, 0, photo))) return true;
+
+  const steps = [0, -32, 32, -64, 64, -100, 100, -150, 150, -220, 220];
+  const offsets = steps.flatMap(x => steps.map(y => ({x, y})))
+    .sort((a, b) => a.x ** 2 + a.y ** 2 - b.x ** 2 - b.y ** 2);
+  for (const {x, y} of offsets) {
+    const dx = x * scale, dy = y * scale;
+    // Keep the photo's visible area inside its original stage bounds when it moves.
+    if (photo && (photo.left + dx < Math.min(photo.left, 0) - .1 ||
+        photo.right + dx > Math.max(photo.right, innerWidth - qr) + .1 ||
+        photo.top + dy < Math.min(photo.top, 0) - .1 ||
+        photo.bottom + dy > Math.max(photo.bottom, innerHeight) + .1)) continue;
+    if (!photoClear(dx, dy)) continue;
+
+    let labelNudge = 0;
+    if (caption) {
+      for (const nudge of steps) {
+        const offset = nudge * scale;
+        if (captionClear(dx, dy + offset) && (!photo || !overlaps(caption, 0, offset, photo))) {
+          labelNudge = nudge;
+          break;
+        }
+      }
+      if (!captionClear(dx, dy + labelNudge * scale) ||
+          (photo && overlaps(caption, 0, labelNudge * scale, photo))) continue;
+    }
+    fragment.element.style.left = `${renderedX(fragment) + x}px`;
+    fragment.element.style.top = `${fragment.box.y + y}px`;
+    if (words && labelNudge) {
+      const [tx, ty] = words.style.translate.split(' ').map(Number.parseFloat);
+      words.style.translate = `${tx}px ${ty + labelNudge}px`;
+    }
+    return true;
+  }
+  return false;
 }
 
 function show(cue, now, due, entry = entries.get(cue.id)) {
@@ -184,12 +191,16 @@ function show(cue, now, due, entry = entries.get(cue.id)) {
   const box = { x: cue.x, y: cue.y, w: cue.width, h };
   Object.assign(fragment, { box, edge, cue, bornAt: now, exitMs: cue.exitMs,
     retireAt: due + cue.stay, removeAt: Infinity });
+  const neighbors = [...fragments].filter(item => item.element.style.visibility !== 'hidden');
+  if (!placeFragment(fragment, neighbors)) {
+    fragment.element.remove();
+    return false;
+  }
   fragments.add(fragment);
-  positionFragment(fragment);
-  avoidCaptionOverlap();
   fragment.element.style.visibility = '';
   effects.animate(fragment, cue.order ?? 'together');
   effects.catchPrevious(fragment, now);
+  return true;
 }
 
 const guestStopKey = 'photomovie-guests-stopped';
@@ -228,8 +239,7 @@ function guestForCue(cue, sample, now) {
     if (!sample.photo && cue.width < 320) return sample;
   }
 
-  const row = guestFeed.take();
-  nextGuestAt = now + (row.played ? 14000 : 0);
+  const row = waiting;
   return {
     id: row.id, photo: row.source ? row.id : null, source: row.source,
     text: row.answer, ratio: sample.ratio, guest: true, fresh: !row.played, alt: '来場者が提供した写真'
@@ -261,9 +271,16 @@ function advance(now) {
       const fresh = waiting && !waiting.played;
       const entry = (!restoreSample || fresh) && now - due < 500 && cue.stay >= (fresh ? 5000 : 8000)
         ? guestForCue(cue, sample, now) : sample;
-      if (entry.guest) cuesReplacedLastTime.add(cue);
       const slot = entry.fresh ? { ...cue, stay: Math.min(cue.stay, 8000) } : cue;
-      show(slot, now, due, entry);
+      if (show(slot, now, due, entry)) {
+        if (entry.guest) {
+          const row = guestFeed.take();
+          nextGuestAt = now + (row.played ? 14000 : 0);
+          cuesReplacedLastTime.add(cue);
+        }
+      } else if (entry.guest) {
+        show(cue, now, due, sample);
+      }
     }
     nextCue++;
     if (nextCue === sequence.length) {
@@ -325,8 +342,12 @@ function fit() {
   screen.style.left = width / 2 + 'px';
   screen.style.setProperty('--visible-extension', edgeExtension + 'px');
   screen.style.setProperty('--scale', scale);
-  for (const fragment of fragments) positionFragment(fragment);
-  avoidCaptionOverlap();
+  const placed = [];
+  for (const fragment of fragments) {
+    const visible = placeFragment(fragment, placed);
+    fragment.element.style.visibility = visible ? '' : 'hidden';
+    if (visible) placed.push(fragment);
+  }
 }
 
 function updatePause() {
