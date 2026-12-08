@@ -2,12 +2,13 @@ import { memories } from './data/memories.js';
 import { cycleSeconds, fadeMs, tracks } from './data/timeline.js';
 import { createEffects } from './effects.js';
 import { createGuestFeed } from './guests.js';
-import { createWebProjectionFeed, submissionUrl } from './web-feed.js';
+import { createWebProjectionFeed } from './web-feed.js';
 
 const screen = document.querySelector('.projection');
 const field = document.querySelector('.fragments');
 const afterlights = document.querySelector('.afterlights');
 const narrow = matchMedia('(max-width: 759px)');
+const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const entries = new Map(memories.map(entry => [entry.id, entry]));
 const images = new Map();
@@ -209,7 +210,7 @@ function guestsStopped() {
 }
 function applyGuestStop() {
   if (!guestsStopped()) return;
-  hideSubmissionQr();
+  if (isLocal) hideSubmissionQr();
   for (const fragment of fragments) {
     if (!fragment.entry.guest) continue;
     fragment.element.remove();
@@ -368,23 +369,6 @@ function updatePause() {
   }
 }
 
-let webIntakeOpen = false;
-
-function updateWebQr(open) {
-  webIntakeOpen = open;
-  if (!webIntakeOpen || guestsStopped()) {
-    hideSubmissionQr();
-    return;
-  }
-  const panel = document.querySelector('.submission-qr');
-  if (!panel || !panel.hidden) return;
-  panel.querySelector('a').href = submissionUrl;
-  panel.querySelector('img').src = new URL('../assets/submission-qr.png', import.meta.url).href;
-  panel.hidden = false;
-  document.body.classList.add('with-submission-qr');
-  fit();
-}
-
 function updateEvent(event,invalid) {
   hiddenSamples=new Set(event.hidden);
   operatorPaused=event.paused;
@@ -444,11 +428,11 @@ async function start() {
     ...sequence.filter(cue => cue.at < 9000).map(cue => images.get(entries.get(cue.id).photo)?.decode())
   ]);
   startedAt=performance.now();
-  if (['localhost', '127.0.0.1'].includes(location.hostname)) {
+  if (isLocal) {
     guestFeed = createGuestFeed(updateEvent);
     void showSubmissionQr();
   } else {
-    guestFeed = createWebProjectionFeed(updateEvent, updateWebQr);
+    guestFeed = createWebProjectionFeed(updateEvent);
   }
   advance(0);
   updatePause();

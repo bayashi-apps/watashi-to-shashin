@@ -1,4 +1,4 @@
-import { submissionUrl, watchExhibit, webPhoto } from './web-feed.js';
+import { watchExhibit, webPhoto } from './web-feed.js';
 import { memories } from './data/memories.js';
 
 const works = document.querySelector('.gallery-works');
@@ -40,8 +40,6 @@ works.append(cards);
 
 
 const visitors = document.querySelector('.gallery-visitors');
-const submit = document.querySelector('.gallery-submit');
-submit.href = submissionUrl;
 const cardsById = new Map();
 const observer = new IntersectionObserver(changes => {
   for (const {target, isIntersecting} of changes) {
@@ -55,7 +53,6 @@ const observer = new IntersectionObserver(changes => {
 }, {rootMargin:'240px'});
 
 watchExhibit(data => {
-  submit.hidden = data.intake !== '受付中';
   if (data.unchanged) return;
   const keep = new Set(data.works.map(entry => entry.id));
   for (const [id, card] of cardsById) {

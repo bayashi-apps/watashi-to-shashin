@@ -48,7 +48,7 @@ export async function webPhoto(id, thumb = false) {
   return 'data:image/jpeg;base64,' + data.image;
 }
 
-export function createWebProjectionFeed(onEvent, onIntake) {
+export function createWebProjectionFeed(onEvent) {
   let works = [];
   let ready;
   let active;
@@ -89,7 +89,6 @@ export function createWebProjectionFeed(onEvent, onIntake) {
     if (ready && (!ids.has(ready.id) || (ready.played &&
         works.some(row => row.id !== active && !played.has(row.id) && !retryAfter.has(row.id))))) ready = null;
     onEvent({hidden:data.hidden || [], paused:false}, invalid);
-    onIntake(data.intake === '受付中');
     void prepare();
   });
   return {
