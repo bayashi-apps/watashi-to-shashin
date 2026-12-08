@@ -1,0 +1,509 @@
+Sample photos: Unsplash (https://unsplash.com/license).
+Photo sources:
+field: https://images.unsplash.com/photo-1470252649378-9c29740c9fa8
+coffee: https://images.unsplash.com/photo-1442512595331-e89e73853f31
+forest: https://images.unsplash.com/photo-1448375240586-882707db888b
+mountain: https://images.unsplash.com/photo-1472396961693-142e6e269027
+sea: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee
+wave: https://images.unsplash.com/photo-1500375592092-40eb2168fd21
+flower: https://images.unsplash.com/photo-1490750967868-88aa4486c946
+window: https://images.unsplash.com/photo-1484101403633-562f891dc89a
+road: https://images.unsplash.com/photo-1500534623283-312aade485b7
+lake: https://images.unsplash.com/photo-1470770841072-f978cf4d019e
+night: https://images.unsplash.com/photo-1477959858617-67f85cf4f1df
+rain: https://images.unsplash.com/photo-1519692933481-e162a57d6721
+cloud: https://images.unsplash.com/photo-1534088568595-a066f410bcda
+leaves: https://images.unsplash.com/photo-1497250681960-ef046c08a56e
+coast: https://images.unsplash.com/photo-1518837695005-2083093ee35b
+
+Embedded fonts:
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Copyright 2021 The Zen Old Mincho Project Authors (https://github.com/googlefonts/zen-oldmincho)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Additional sample photos from Pexels (https://www.pexels.com/license/):
+https://www.pexels.com/photo/28107022/ — Alexander Mass
+https://www.pexels.com/photo/7880806/ — Barbara Olsen
+https://www.pexels.com/photo/8289766/ — Duc Anh Nguyen
+All words are fictional examples and do not represent the people photographed.
+
+Additional Pexels works:
+https://www.pexels.com/photo/5226492/
+https://www.pexels.com/photo/5225332/
+https://www.pexels.com/photo/7545249/
+https://www.pexels.com/photo/9354907/
+https://www.pexels.com/photo/8065041/
+https://www.pexels.com/photo/29482609/
+https://www.pexels.com/photo/30508318/
+https://www.pexels.com/photo/31359811/
+https://www.pexels.com/photo/20188514/
+https://www.pexels.com/photo/17968434/
+https://www.pexels.com/photo/11399666/
+https://www.pexels.com/photo/21701368/
+https://www.pexels.com/photo/10397361/
+https://www.pexels.com/photo/28056748/
+https://www.pexels.com/photo/35757361/
+https://www.pexels.com/photo/35577421/
+https://www.pexels.com/photo/6207319/
+https://www.pexels.com/photo/16622818/
+https://www.pexels.com/photo/19261787/
+https://www.pexels.com/photo/6547837/
+https://www.pexels.com/photo/30547186/
+https://www.pexels.com/photo/8366055/
+https://www.pexels.com/photo/15253392/
+https://www.pexels.com/photo/30616419/
+https://www.pexels.com/photo/35879518/
+https://www.pexels.com/photo/4520677/
+https://www.pexels.com/photo/10181182/
+https://www.pexels.com/photo/29562692/
+
+Source Serif 4 font license:
+Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+https://www.pexels.com/photo/34384404/
+https://www.pexels.com/photo/5693026/
+
+ADDITIONAL STOCK PHOTOS (Pexels license):
+breakfast-table | https://www.pexels.com/photo/5720775/
+father-field | https://www.pexels.com/photo/8573559/
+daughter-note | https://www.pexels.com/photo/4149012/
+flower-table | https://www.pexels.com/photo/8460339/
+beach-friends | https://www.pexels.com/photo/7568841/
+friends-breakfast | https://www.pexels.com/photo/4746564/
+window-flowers | https://www.pexels.com/photo/11733936/
+mirror-camera | https://www.pexels.com/photo/25047727/
+album-child | https://www.pexels.com/photo/6074051/
+phone-gather | https://www.pexels.com/photo/13929215/
+album-family | https://www.pexels.com/photo/6667330/
+breakfast-for-one | https://www.pexels.com/photo/7518967/
+
+TEXT REFERENCES FOR THIS DEMONSTRATION:
+Verbatim excerpts and paraphrases of public first-person answers are listed below.
+Stock photographs are illustrative and do not depict or identify the speakers.
+first-light | verbatim excerpt | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+that-light | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+family-walk | verbatim excerpt | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+seasons | paraphrase | まこりす「私にとって写真とは ～その2：写真を通じて～」 | https://note.com/macorisu_photo/n/nef3803333fdb
+time | verbatim excerpt | Photojoy「AS A PHOTOGRAPHER #001」 | https://photojoy.jp/magazine/special/interview/0002/
+connection | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+dinner | paraphrase | wacamera／ソニー「SNSで映える写真撮影のヒント #2」 | https://www.sony.jp/feature/contents/a/emotion02_lp/
+touch | paraphrase | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+ordinary | verbatim excerpt | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+calling | paraphrase | Arata「2025年、年の瀬に思う。」 | https://note.com/aratanote/n/n1c77aab182d5
+detour | paraphrase | Kazuya Kitamura「僕にとって写真とは何だろう」 | https://note.com/kitakazuya/n/neddb8a59d008
+everything | paraphrase | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+still | paraphrase | 大北瑛斗「なんだろう。」 | https://note.com/okt_img/n/n743e66cbfd11
+air | verbatim excerpt | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+blue | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+postcard | paraphrase | wacamera／ソニー「SNSで映える写真撮影のヒント #2」 | https://www.sony.jp/feature/contents/a/emotion02_lp/
+leaves | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+bikes | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+street-bikes | paraphrase | Shu Tsuchiya「わたしにとって写真とは」 | https://note.com/tokyo_street_pix/n/n9123f2889ffa
+albums | verbatim excerpt | wacamera／ソニー「SNSで映える写真撮影のヒント #2」 | https://www.sony.jp/feature/contents/a/emotion02_lp/
+winter-window | verbatim excerpt | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+rain-city | paraphrase | かめんさん「写真とは、自分の視点を残すためのもの」 | https://note.com/xkamen/n/nb709b0d27381
+osaka | paraphrase | Shu Tsuchiya「わたしにとって写真とは」 | https://note.com/tokyo_street_pix/n/n9123f2889ffa
+train-view | paraphrase | 小関一成「知覚を拡張する写真」 | https://www.kazuakikoseki.com/pg207.html
+table-coffee | verbatim excerpt | Hiroyuki Suzuki／Tokyo Journal | https://www.tokyojournal.com/sections/tokyo-photography/item/298-moments-in-construction-photography
+kitchen-window | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+window-book | paraphrase | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+two-cups | paraphrase | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+window-dog | paraphrase | wacamera／ソニー「SNSで映える写真撮影のヒント #2」 | https://www.sony.jp/feature/contents/a/emotion02_lp/
+window-cats | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+misty-field | paraphrase | kumo「私にとって、写真を撮るということ。」 | https://note.com/cc_usa9/n/n483948684a77
+blue-bay | verbatim excerpt | Hellen van Meene／The United Nations of Photography | https://unitednationsofphotography.com/2026/01/24/what-does-photography-mean-to-you-hellen-van-meene/
+sea-sunset | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+fog-shore | paraphrase | 阿波川島「自己紹介」 | https://note.com/awa_kawashima/n/n85eb83de6bd7
+english-opening | paraphrase | Hanako、写真アンケート vol.2（個々の回答者は各Q4を参照） | https://news.livedoor.com/article/detail/16637243/
+written-7 | paraphrase | まこりす「私にとって写真とは ～その2：写真を通じて～」 | https://note.com/macorisu_photo/n/nef3803333fdb
+written-8 | paraphrase | Hanako Web、写真アンケート vol.1（個々の回答者は各Q4を参照） | https://hanako.tokyo/learn/94359/
+written-10 | verbatim excerpt | Mark Steinmetz／The United Nations of Photography | https://unitednationsofphotography.com/2026/01/20/what-does-photography-mean-to-you-mark-steinmetz/
+written-11 | paraphrase | CRIE「自己紹介」 | https://note.com/crie_lab/n/n707acbc59dc3
+written-20 | paraphrase | Kazuya Kitamura「僕にとって写真とは何だろう」 | https://note.com/kitakazuya/n/neddb8a59d008
+written-21 | paraphrase | 大北瑛斗「なんだろう。」 | https://note.com/okt_img/n/n743e66cbfd11
+
+Everyday Japan photo selection — Unsplash License. Original assets retained.
+jp-street | https://unsplash.com/photos/bhGamPVyHcE | https://images.unsplash.com/photo-1788180701927-4fd1250d6838
+jp-lane | https://unsplash.com/photos/q_S_2hW_7CE | https://images.unsplash.com/photo-1767520045928-35b61ccd2e8b
+jp-town | https://unsplash.com/photos/Ft6I9JDWAxA | https://images.unsplash.com/photo-1769967421402-1af5c3c0d86b
+jp-park | https://unsplash.com/photos/gW_RtI5Nz3A | https://images.unsplash.com/photo-1664080707597-fefee5ecc25c
+jp-children | https://unsplash.com/photos/Esu5CjK5kyw | https://images.unsplash.com/photo-1768329242141-6b93cf7bc2d2
+jp-coast | https://unsplash.com/photos/c0zupu4M610 | https://images.unsplash.com/photo-1774300753609-36f7d704ff9c
+jp-bay | https://unsplash.com/photos/JQ1wQMMPajo | https://images.unsplash.com/photo-1774285113669-fe817ee7b935
+jp-river | https://unsplash.com/photos/ZhaY8bWQY6M | https://images.unsplash.com/photo-1779428261051-45d8c9f1ec7a
+jp-breakfast | https://unsplash.com/photos/Mk3NKQboQkA | https://images.unsplash.com/photo-1680137248903-7af5d51a3350
+jp-sandwich | https://unsplash.com/photos/zBYTEae3mXc | https://images.unsplash.com/photo-1772198537594-7b371fa19a59
+jp-bread | https://unsplash.com/photos/HpszW8LhbHo | https://images.unsplash.com/photo-1759503263076-d13a96afee62
